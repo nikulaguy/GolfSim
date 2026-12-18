@@ -1,0 +1,20 @@
+@import "@fontsource/reddit-sans/400.css";
+@import "@fontsource/reddit-sans/500.css";
+@import "@fontsource/reddit-sans/600.css";
+@import "@fontsource/reddit-sans/700.css";
+@import "@frontguys/ds/reset.css";
+@import "@frontguys/ds/tokens.css";
+@import "./themes.css";
+
+html {
+  background-color: var(--semantic-background-default);
+  color: var(--semantic-foreground-default);
+  font-family: var(--font-stack-sans-serif);
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-block-size: 100dvh;
+}

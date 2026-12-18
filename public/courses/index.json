@@ -1,0 +1,1222 @@
+{
+ "generatedAt": "2026-12-17T12:35:55.401Z",
+ "courses": [
+  {
+   "id": "crecy-golf-club-w41736051",
+   "osmId": "w41736051",
+   "name": "Crécy Golf Club",
+   "city": "Crécy-la-Chapelle",
+   "center": [
+    2.939401321205264,
+    48.843470570423925
+   ],
+   "status": "partial",
+   "holeCount": 27,
+   "holesWithGreen": 0,
+   "size": 132307
+  },
+  {
+   "id": "exclusiv-golf-de-courson-w155575427",
+   "osmId": "w155575427",
+   "name": "Exclusiv Golf de Courson",
+   "center": [
+    2.1311767112761273,
+    48.597485040733744
+   ],
+   "status": "complete",
+   "holeCount": 36,
+   "holesWithGreen": 36,
+   "size": 504014
+  },
+  {
+   "id": "golf-bluegreen-bellefontaine-w687955612",
+   "osmId": "w687955612",
+   "name": "Golf Bluegreen Bellefontaine",
+   "center": [
+    2.4577743601424986,
+    49.08872707448143
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 8118
+  },
+  {
+   "id": "golf-bluegreen-rueil-malmaison-w425982307",
+   "osmId": "w425982307",
+   "name": "Golf Bluegreen Rueil-Malmaison",
+   "center": [
+    2.1602091668591843,
+    48.87851325830567
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 60747
+  },
+  {
+   "id": "golf-clement-ader-r2915032",
+   "osmId": "r2915032",
+   "name": "Golf Clément Ader",
+   "center": [
+    2.7133680066460677,
+    48.74604428054818
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 13391
+  },
+  {
+   "id": "golf-d-ableiges-r20324338",
+   "osmId": "r20324338",
+   "name": "Golf d'Ableiges",
+   "center": [
+    1.9858723027658032,
+    49.082964415213254
+   ],
+   "status": "complete",
+   "holeCount": 27,
+   "holesWithGreen": 27,
+   "size": 202219
+  },
+  {
+   "id": "golf-d-ecancourt-w74463795",
+   "osmId": "w74463795",
+   "name": "Golf d'Ecancourt",
+   "center": [
+    2.0149705951116195,
+    49.00894274146185
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 41100
+  },
+  {
+   "id": "golf-d-etiolles-w194844502",
+   "osmId": "w194844502",
+   "name": "Golf d'Étiolles",
+   "center": [
+    2.473843056182213,
+    48.64386584686995
+   ],
+   "status": "complete",
+   "holeCount": 25,
+   "holesWithGreen": 25,
+   "size": 204732
+  },
+  {
+   "id": "golf-d-ormesson-w27486869",
+   "osmId": "w27486869",
+   "name": "Golf d’Ormesson",
+   "center": [
+    2.554234722203607,
+    48.78674991707949
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 162036
+  },
+  {
+   "id": "golf-d-ozoir-la-ferriere-w28684357",
+   "osmId": "w28684357",
+   "name": "Golf d'Ozoir-la-Ferrière",
+   "center": [
+    2.647120639974427,
+    48.76321495395785
+   ],
+   "status": "complete",
+   "holeCount": 27,
+   "holesWithGreen": 27,
+   "size": 219404
+  },
+  {
+   "id": "golf-de-bethemont-r1310109",
+   "osmId": "r1310109",
+   "name": "Golf de Béthemont",
+   "city": "Poissy",
+   "center": [
+    1.9962750772533224,
+    48.90983667926671
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 153347
+  },
+  {
+   "id": "golf-de-buc-toussus-w156015232",
+   "osmId": "w156015232",
+   "name": "Golf de Buc-Toussus",
+   "center": [
+    2.128873291705285,
+    48.76320680056449
+   ],
+   "status": "complete",
+   "holeCount": 12,
+   "holesWithGreen": 12,
+   "size": 39412
+  },
+  {
+   "id": "golf-de-bussy-guermantes-r375467",
+   "osmId": "r375467",
+   "name": "Golf de Bussy-Guermantes",
+   "center": [
+    2.7122352816451984,
+    48.8483068469537
+   ],
+   "status": "complete",
+   "holeCount": 27,
+   "holesWithGreen": 27,
+   "size": 190899
+  },
+  {
+   "id": "golf-de-cely-w23009387",
+   "osmId": "w23009387",
+   "name": "Golf de Cély",
+   "center": [
+    2.526781565659389,
+    48.46671892537087
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 189635
+  },
+  {
+   "id": "golf-de-cergy-vaureal-r17130632",
+   "osmId": "r17130632",
+   "name": "Golf de Cergy Vauréal",
+   "center": [
+    2.008711651909112,
+    49.03764846581117
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 143340
+  },
+  {
+   "id": "golf-de-domont-montmorency-w111797453",
+   "osmId": "w111797453",
+   "name": "Golf de Domont-Montmorency",
+   "center": [
+    2.312136174511389,
+    49.02251149257332
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 150873
+  },
+  {
+   "id": "golf-de-feucherolles-w47473272",
+   "osmId": "w47473272",
+   "name": "Golf de Feucherolles",
+   "center": [
+    1.9882820222207773,
+    48.87214828950714
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 174013
+  },
+  {
+   "id": "golf-de-fontainebleau-w42287906",
+   "osmId": "w42287906",
+   "name": "Golf de Fontainebleau",
+   "center": [
+    2.6790926233742156,
+    48.39703377693258
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 204324
+  },
+  {
+   "id": "golf-de-forges-les-bains-w159969048",
+   "osmId": "w159969048",
+   "name": "Golf de Forges Les Bains",
+   "center": [
+    2.0738122177725953,
+    48.63280417036033
+   ],
+   "status": "partial",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 18516
+  },
+  {
+   "id": "golf-de-fourqueux-w47473334",
+   "osmId": "w47473334",
+   "name": "Golf de Fourqueux",
+   "center": [
+    2.0552588326842316,
+    48.885234433618926
+   ],
+   "status": "partial",
+   "holeCount": 27,
+   "holesWithGreen": 1,
+   "size": 126081
+  },
+  {
+   "id": "golf-de-gadancourt-r21184875",
+   "osmId": "r21184875",
+   "name": "Golf de Gadancourt",
+   "center": [
+    1.8625690270025879,
+    49.09993339737271
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 150015
+  },
+  {
+   "id": "golf-de-gif-sur-yvette-chevry-r19268438",
+   "osmId": "r19268438",
+   "name": "Golf de Gif-sur-Yvette Chevry",
+   "center": [
+    2.119194052511798,
+    48.68714336729662
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 58516
+  },
+  {
+   "id": "golf-de-guerville-w168102447",
+   "osmId": "w168102447",
+   "name": "Golf de Guerville",
+   "center": [
+    1.7638617660369023,
+    48.95768656930236
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 137084
+  },
+  {
+   "id": "golf-de-joyenval-r2351017",
+   "osmId": "r2351017",
+   "name": "Golf de Joyenval",
+   "center": [
+    2.0247647984685515,
+    48.89056650199457
+   ],
+   "status": "complete",
+   "holeCount": 37,
+   "holesWithGreen": 37,
+   "size": 273688
+  },
+  {
+   "id": "golf-de-l-hermitage-w685169687",
+   "osmId": "w685169687",
+   "name": "Golf de l'Hermitage",
+   "center": [
+    2.1147733639683377,
+    49.061559913418435
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 304
+  },
+  {
+   "id": "golf-de-l-ile-de-loisirs-de-bois-le-roi-w25995180",
+   "osmId": "w25995180",
+   "name": "Golf de l'Île de loisirs de Bois-le-Roi",
+   "center": [
+    2.7237442357223705,
+    48.4842835642305
+   ],
+   "status": "partial",
+   "holeCount": 9,
+   "holesWithGreen": 0,
+   "size": 30397
+  },
+  {
+   "id": "golf-de-l-ile-fleurie-w166523254",
+   "osmId": "w166523254",
+   "name": "Golf de l'Île Fleurie",
+   "center": [
+    2.1795708737838737,
+    48.9027599323331
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 60614
+  },
+  {
+   "id": "golf-de-l-isle-adam-w166054741",
+   "osmId": "w166054741",
+   "name": "Golf de l'Isle Adam",
+   "center": [
+    2.2661255774740146,
+    49.11459611815457
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 163695
+  },
+  {
+   "id": "golf-de-l-yvette-w299046267",
+   "osmId": "w299046267",
+   "name": "Golf de l'Yvette",
+   "center": [
+    2.2480961071002046,
+    48.6991904034761
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 295
+  },
+  {
+   "id": "golf-de-la-croix-des-anges-w1447253378",
+   "osmId": "w1447253378",
+   "name": "Golf de la Croix des Anges",
+   "center": [
+    2.6272403194136724,
+    48.60915964753355
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 319
+  },
+  {
+   "id": "golf-de-la-forteresse-w243804869",
+   "osmId": "w243804869",
+   "name": "Golf de la Forteresse",
+   "center": [
+    2.9541420268730714,
+    48.29701993778274
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 308
+  },
+  {
+   "id": "golf-de-la-grande-vallee-w27134737",
+   "osmId": "w27134737",
+   "name": "Golf de la Grande Vallée",
+   "city": "Gonesse",
+   "center": [
+    2.43685462692309,
+    48.99415753982018
+   ],
+   "status": "partial",
+   "holeCount": 9,
+   "holesWithGreen": 8,
+   "size": 86112
+  },
+  {
+   "id": "golf-de-la-marsaudiere-w343687533",
+   "osmId": "w343687533",
+   "name": "Golf de la Marsaudière",
+   "city": "Chevry-Cossigny",
+   "center": [
+    2.697376134646276,
+    48.74487416761039
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 334
+  },
+  {
+   "id": "golf-de-lesigny-reveillon-w28797766",
+   "osmId": "w28797766",
+   "name": "Golf de Lésigny-Réveillon",
+   "center": [
+    2.6097892794693944,
+    48.728022028928294
+   ],
+   "status": "complete",
+   "holeCount": 36,
+   "holesWithGreen": 36,
+   "size": 329219
+  },
+  {
+   "id": "golf-de-maisons-laffitte-r7886332",
+   "osmId": "r7886332",
+   "name": "Golf de Maisons Laffitte",
+   "center": [
+    2.1719195969673017,
+    48.95596830728438
+   ],
+   "status": "partial",
+   "holeCount": 9,
+   "holesWithGreen": 6,
+   "size": 35454
+  },
+  {
+   "id": "golf-de-marivaux-w166326788",
+   "osmId": "w166326788",
+   "name": "Golf de Marivaux",
+   "center": [
+    2.169090712736278,
+    48.6300978083988
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 140767
+  },
+  {
+   "id": "golf-de-marolles-en-brie-r19211100",
+   "osmId": "r19211100",
+   "name": "Golf de Marolles-en-Brie",
+   "center": [
+    2.550410361553612,
+    48.72852357149676
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 123402
+  },
+  {
+   "id": "golf-de-maudetour-w145189474",
+   "osmId": "w145189474",
+   "name": "Golf de Maudétour",
+   "center": [
+    1.7702047321160395,
+    49.0914299951669
+   ],
+   "status": "partial",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 4077
+  },
+  {
+   "id": "golf-de-meaux-boutigny-w1019723368",
+   "osmId": "w1019723368",
+   "name": "Golf de Meaux-Boutigny",
+   "center": [
+    2.9352361913000315,
+    48.92480095721342
+   ],
+   "status": "partial",
+   "holeCount": 27,
+   "holesWithGreen": 22,
+   "size": 161506
+  },
+  {
+   "id": "golf-de-mennecy-chevannes-w209108682",
+   "osmId": "w209108682",
+   "name": "Golf de Mennecy Chevannes",
+   "center": [
+    2.4546464232437297,
+    48.539277802676956
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 254677
+  },
+  {
+   "id": "golf-de-montgriffon-r7743283",
+   "osmId": "r7743283",
+   "name": "Golf de Montgriffon",
+   "city": "Luzarches",
+   "center": [
+    2.3984146899754304,
+    49.11538114582765
+   ],
+   "status": "complete",
+   "holeCount": 19,
+   "holesWithGreen": 18,
+   "size": 172964
+  },
+  {
+   "id": "golf-de-noisy-le-roi-w22604155",
+   "osmId": "w22604155",
+   "name": "Golf de Noisy le Roi",
+   "center": [
+    2.0458591937980946,
+    48.85396894919897
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 42896
+  },
+  {
+   "id": "golf-de-paris-r9926146",
+   "osmId": "r9926146",
+   "name": "Golf de Paris",
+   "center": [
+    2.2040235361802596,
+    48.858621374307496
+   ],
+   "status": "complete",
+   "holeCount": 15,
+   "holesWithGreen": 15,
+   "size": 106409
+  },
+  {
+   "id": "golf-de-roissy-w87256088",
+   "osmId": "w87256088",
+   "name": "Golf de Roissy",
+   "center": [
+    2.4974066026694737,
+    49.001272260767784
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 188841
+  },
+  {
+   "id": "golf-de-rosny-sous-bois-w23279540",
+   "osmId": "w23279540",
+   "name": "Golf de Rosny-sous-Bois",
+   "center": [
+    2.4737771524317123,
+    48.875640448602944
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 50812
+  },
+  {
+   "id": "golf-de-saint-aubin-r19230188",
+   "osmId": "r19230188",
+   "name": "Golf de Saint-Aubin",
+   "center": [
+    2.1438890184849817,
+    48.71782224053296
+   ],
+   "status": "partial",
+   "holeCount": 33,
+   "holesWithGreen": 0,
+   "size": 101035
+  },
+  {
+   "id": "golf-de-saint-cloud-w22752042",
+   "osmId": "w22752042",
+   "name": "Golf de Saint-Cloud",
+   "center": [
+    2.182074117879731,
+    48.8522318970066
+   ],
+   "status": "complete",
+   "holeCount": 36,
+   "holesWithGreen": 36,
+   "size": 335060
+  },
+  {
+   "id": "golf-de-saint-germain-en-laye-w1350321773",
+   "osmId": "w1350321773",
+   "name": "Golf de Saint-Germain-en-Laye",
+   "center": [
+    2.0548352003284713,
+    48.917081363135445
+   ],
+   "status": "complete",
+   "holeCount": 27,
+   "holesWithGreen": 27,
+   "size": 222228
+  },
+  {
+   "id": "golf-de-saint-germain-les-corbeil-r19218935",
+   "osmId": "r19218935",
+   "name": "Golf de Saint-Germain-lès-Corbeil",
+   "center": [
+    2.4865462406062955,
+    48.63710043844536
+   ],
+   "status": "partial",
+   "holeCount": 18,
+   "holesWithGreen": 1,
+   "size": 83103
+  },
+  {
+   "id": "golf-de-saint-nom-la-breteche-w22604082",
+   "osmId": "w22604082",
+   "name": "Golf de Saint-Nom la Bretêche",
+   "center": [
+    2.0275231137512923,
+    48.84779656466375
+   ],
+   "status": "complete",
+   "holeCount": 35,
+   "holesWithGreen": 35,
+   "size": 237454
+  },
+  {
+   "id": "golf-de-saint-ouen-l-aumone-r444895",
+   "osmId": "r444895",
+   "name": "Golf de Saint-Ouen l'Aumône",
+   "center": [
+    2.1108006550661607,
+    49.05112059766493
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 29785
+  },
+  {
+   "id": "golf-de-saint-quentin-en-yvelines-w22673458",
+   "osmId": "w22673458",
+   "name": "Golf de Saint-Quentin en Yvelines",
+   "center": [
+    1.9926410915255566,
+    48.79224183268602
+   ],
+   "status": "partial",
+   "holeCount": 42,
+   "holesWithGreen": 36,
+   "size": 279180
+  },
+  {
+   "id": "golf-de-senart-r2849080",
+   "osmId": "r2849080",
+   "name": "Golf de Sénart",
+   "center": [
+    2.514819053068789,
+    48.62073772523021
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 182231
+  },
+  {
+   "id": "golf-de-seraincourt-w42303198",
+   "osmId": "w42303198",
+   "name": "Golf de Seraincourt",
+   "center": [
+    1.871256077130365,
+    49.01806056542934
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 143364
+  },
+  {
+   "id": "golf-de-thiverval-grignon-w1055963578",
+   "osmId": "w1055963578",
+   "name": "Golf de Thiverval-Grignon",
+   "center": [
+    1.9177457331464234,
+    48.83835588213393
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 185941
+  },
+  {
+   "id": "golf-de-vaires-torcy-w31513841",
+   "osmId": "w31513841",
+   "name": "Golf de Vaires-Torcy",
+   "center": [
+    2.6578191626302847,
+    48.86238871670268
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 90509
+  },
+  {
+   "id": "golf-de-val-grand-w24809232",
+   "osmId": "w24809232",
+   "name": "Golf de Val Grand",
+   "center": [
+    2.3823421607999338,
+    48.60640600533129
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 118761
+  },
+  {
+   "id": "golf-de-verrieres-le-buisson-w213162073",
+   "osmId": "w213162073",
+   "name": "Golf de Verrières-le-Buisson",
+   "center": [
+    2.239299160856651,
+    48.737778521687794
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 44303
+  },
+  {
+   "id": "golf-de-villacoublay-air-w47422171",
+   "osmId": "w47422171",
+   "name": "Golf de Villacoublay-Air",
+   "center": [
+    2.201016223921174,
+    48.76755193267048
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 1607
+  },
+  {
+   "id": "golf-de-villarceaux-w148729888",
+   "osmId": "w148729888",
+   "name": "Golf de Villarceaux",
+   "center": [
+    1.7167222207358745,
+    49.11072481882153
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 4287
+  },
+  {
+   "id": "golf-de-villarceaux-w148729889",
+   "osmId": "w148729889",
+   "name": "Golf de Villarceaux",
+   "center": [
+    1.7050763546171257,
+    49.11552748751998
+   ],
+   "status": "partial",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 6427
+  },
+  {
+   "id": "golf-de-villennes-w85447354",
+   "osmId": "w85447354",
+   "name": "Golf de Villennes",
+   "center": [
+    1.989405331626681,
+    48.93156424530474
+   ],
+   "status": "complete",
+   "holeCount": 24,
+   "holesWithGreen": 23,
+   "size": 162921
+  },
+  {
+   "id": "golf-de-viltain-saint-marc-r14180078",
+   "osmId": "r14180078",
+   "name": "Golf de Viltain Saint-Marc",
+   "center": [
+    2.1476491225405145,
+    48.75412233652389
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 145059
+  },
+  {
+   "id": "golf-departemental-r17333547",
+   "osmId": "r17333547",
+   "name": "Golf départemental",
+   "city": "LIVRY-GARGAN",
+   "center": [
+    2.5447066526969273,
+    48.935246323739754
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 39882
+  },
+  {
+   "id": "golf-des-boucles-de-seine-w42285314",
+   "osmId": "w42285314",
+   "name": "Golf des Boucles de Seine",
+   "center": [
+    1.6779993200738723,
+    49.064848940560296
+   ],
+   "status": "partial",
+   "holeCount": 24,
+   "holesWithGreen": 1,
+   "size": 79745
+  },
+  {
+   "id": "golf-des-yvelines-w120946651",
+   "osmId": "w120946651",
+   "name": "Golf des Yvelines",
+   "center": [
+    1.7380015319428501,
+    48.79501071014654
+   ],
+   "status": "complete",
+   "holeCount": 27,
+   "holesWithGreen": 26,
+   "size": 206471
+  },
+  {
+   "id": "golf-disneyland-r62114",
+   "osmId": "r62114",
+   "name": "Golf Disneyland",
+   "center": [
+    2.809051978197707,
+    48.85442762845134
+   ],
+   "status": "complete",
+   "holeCount": 27,
+   "holesWithGreen": 27,
+   "size": 369243
+  },
+  {
+   "id": "golf-du-chateau-d-augerville-w594773158",
+   "osmId": "w594773158",
+   "name": "Golf du château d’Augerville",
+   "city": "Augerville-la-Rivière",
+   "center": [
+    2.4416965469740677,
+    48.248742449541325
+   ],
+   "status": "partial",
+   "holeCount": 18,
+   "holesWithGreen": 3,
+   "size": 125630
+  },
+  {
+   "id": "golf-du-chateau-de-la-chouette-r21742414",
+   "osmId": "r21742414",
+   "name": "Golf du Château de la Chouette",
+   "center": [
+    1.8843454654150589,
+    49.02527558833142
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 145927
+  },
+  {
+   "id": "golf-du-chateau-de-rochefort-w242406556",
+   "osmId": "w242406556",
+   "name": "Golf du Château de Rochefort",
+   "center": [
+    2.0002367537041597,
+    48.58515190367076
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 176162
+  },
+  {
+   "id": "golf-du-coudray-montceaux-w23068336",
+   "osmId": "w23068336",
+   "name": "Golf du Coudray-Montceaux",
+   "center": [
+    2.5090573662239137,
+    48.564757345807024
+   ],
+   "status": "complete",
+   "holeCount": 27,
+   "holesWithGreen": 27,
+   "size": 200571
+  },
+  {
+   "id": "golf-du-haras-de-jardy-r19268500",
+   "osmId": "r19268500",
+   "name": "Golf du Haras de Jardy",
+   "center": [
+    2.15544555664419,
+    48.83060293782864
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 57202
+  },
+  {
+   "id": "golf-du-haras-lupin-w167467631",
+   "osmId": "w167467631",
+   "name": "Golf du Haras Lupin",
+   "center": [
+    2.1616968618852415,
+    48.844616892059314
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 68463
+  },
+  {
+   "id": "golf-du-parc-du-tremblay-w174117499",
+   "osmId": "w174117499",
+   "name": "Golf du Parc du Tremblay",
+   "center": [
+    2.484881122998873,
+    48.82303027389022
+   ],
+   "status": "complete",
+   "holeCount": 9,
+   "holesWithGreen": 9,
+   "size": 42070
+  },
+  {
+   "id": "golf-du-prieure-w42346959",
+   "osmId": "w42346959",
+   "name": "Golf du Prieuré",
+   "center": [
+    1.7913111505740555,
+    49.051851668452066
+   ],
+   "status": "partial",
+   "holeCount": 4,
+   "holesWithGreen": 4,
+   "size": 50380
+  },
+  {
+   "id": "golf-du-tremblay-w184742274",
+   "osmId": "w184742274",
+   "name": "Golf du Tremblay",
+   "center": [
+    1.8702000084037513,
+    48.77541339681612
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 106910
+  },
+  {
+   "id": "golf-educatif-de-collegien-w1398563959",
+   "osmId": "w1398563959",
+   "name": "Golf éducatif de Collégien",
+   "center": [
+    2.6752336297176624,
+    48.838533309009755
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 2037
+  },
+  {
+   "id": "golf-isabella-w47473145",
+   "osmId": "w47473145",
+   "name": "Golf Isabella",
+   "center": [
+    1.937365111064567,
+    48.795048646916335
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 4409
+  },
+  {
+   "id": "golf-national-w290619725",
+   "osmId": "w290619725",
+   "name": "Golf National",
+   "center": [
+    2.0828371752531303,
+    48.75187967124618
+   ],
+   "status": "complete",
+   "holeCount": 40,
+   "holesWithGreen": 39,
+   "size": 431082
+  },
+  {
+   "id": "golf-parislongchamp-w579387325",
+   "osmId": "w579387325",
+   "name": "Golf ParisLongchamp",
+   "city": "Paris",
+   "center": [
+    2.2327529253574467,
+    48.85655877253254
+   ],
+   "status": "partial",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 9200
+  },
+  {
+   "id": "golf-sans-nom-r11110556",
+   "osmId": "r11110556",
+   "name": "Golf sans nom",
+   "center": [
+    2.718393956148109,
+    48.8131708011311
+   ],
+   "status": "partial",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 10826
+  },
+  {
+   "id": "golf-sans-nom-w1071941781",
+   "osmId": "w1071941781",
+   "name": "Golf sans nom",
+   "center": [
+    2.2611414312153415,
+    48.891184779113345
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 294
+  },
+  {
+   "id": "golf-sans-nom-w123654812",
+   "osmId": "w123654812",
+   "name": "Golf sans nom",
+   "center": [
+    2.95032754778768,
+    48.563093665057885
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 5654
+  },
+  {
+   "id": "golf-sans-nom-w1263279760",
+   "osmId": "w1263279760",
+   "name": "Golf sans nom",
+   "center": [
+    2.0935096826937607,
+    48.71969050100884
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 293
+  },
+  {
+   "id": "golf-sans-nom-w921867815",
+   "osmId": "w921867815",
+   "name": "Golf sans nom",
+   "center": [
+    2.5107073657779466,
+    48.56065980044607
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 292
+  },
+  {
+   "id": "golf-sans-nom-w87253546",
+   "osmId": "w87253546",
+   "name": "Golf sans nom",
+   "center": [
+    2.484880784547057,
+    48.99622503052074
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 289
+  },
+  {
+   "id": "la-vaucouleurs-golf-club-w817784239",
+   "osmId": "w817784239",
+   "name": "La Vaucouleurs Golf Club",
+   "center": [
+    1.6211636904258795,
+    48.87842764690352
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 18287
+  },
+  {
+   "id": "paris-international-golf-club-w49038958",
+   "osmId": "w49038958",
+   "name": "Paris International Golf Club",
+   "center": [
+    2.2917538423524677,
+    49.05032397409959
+   ],
+   "status": "complete",
+   "holeCount": 18,
+   "holesWithGreen": 18,
+   "size": 169810
+  },
+  {
+   "id": "practice-de-golf-du-chateau-de-villiers-le-mahieu-w830322596",
+   "osmId": "w830322596",
+   "name": "Practice de Golf du Château de Villiers-le-Mahieu",
+   "center": [
+    1.767187378465952,
+    48.85548401811992
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 548
+  },
+  {
+   "id": "practice-golf-w186903193",
+   "osmId": "w186903193",
+   "name": "Practice Golf",
+   "center": [
+    2.2956932151772693,
+    48.72647980445169
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 291
+  },
+  {
+   "id": "prive-domaine-dassault-w56236701",
+   "osmId": "w56236701",
+   "name": "Privé (domaine Dassault)",
+   "center": [
+    1.910573253128578,
+    48.75150275715621
+   ],
+   "status": "missing",
+   "holeCount": 0,
+   "holesWithGreen": 0,
+   "size": 309
+  },
+  {
+   "id": "racing-club-de-france-golf-de-la-boulie-w1408185825",
+   "osmId": "w1408185825",
+   "name": "Racing Club de France - Golf de la Boulie",
+   "center": [
+    2.1473094362647003,
+    48.77974548422503
+   ],
+   "status": "complete",
+   "holeCount": 45,
+   "holesWithGreen": 45,
+   "size": 393725
+  },
+  {
+   "id": "rouge-w1350396782",
+   "osmId": "w1350396782",
+   "name": "Rouge",
+   "center": [
+    2.0281340408935313,
+    48.84951346540993
+   ],
+   "status": "complete",
+   "holeCount": 20,
+   "holesWithGreen": 20,
+   "size": 159584
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+.full {
+  align-self: stretch;
+  min-inline-size: 0;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base-4);
+}
+
+.sectionTitle {
+  margin-block-end: var(--spacing-base-2);
+}
+
+.banner {
+  align-self: stretch;
+  border: 1px solid var(--semantic-border-info);
+  border-radius: var(--radius-lg);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base-1);
+}
+
+/* Lecture en un coup d'œil, en plein soleil : grands chiffres, libellés courts */
+.distances {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-base-3);
+  margin: 0;
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+
+  & > div {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-base-0);
+    padding: var(--spacing-base-3);
+    border: 1px solid var(--semantic-border-subtle);
+    border-radius: var(--radius-lg);
+  }
+
+  & dt {
+    font: var(--text-caption-1);
+    color: var(--semantic-foreground-subtle);
+  }
+
+  & dd {
+    margin: 0;
+    font: var(--text-heading-4);
+  }
+
+  & .center {
+    grid-column: 1 / -1;
+    border-color: var(--semantic-border-interactive);
+    background-color: var(--semantic-background-subtle);
+
+    & dd {
+      font: var(--text-heading-1);
+      line-height: 1.1;
+    }
+  }
+}
+
+/* F07 RG3 : grisé et barré en plus de la mention texte ; gris « subtle » pour garder un contraste suffisant */
+.imprecise dd {
+  color: var(--semantic-foreground-subtle);
+  text-decoration: line-through;
+}
+
+.meta {
+  margin: 0;
+  font: var(--text-caption-1);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-subtle);
+}
+
+.warning {
+  margin: 0;
+  padding: var(--spacing-base-2) var(--spacing-base-3);
+  border-inline-start: var(--spacing-base-1) solid
+    var(--semantic-border-warning);
+  background-color: var(--semantic-background-warning);
+  font: var(--text-caption-1);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+}
+
+.details {
+  font: var(--text-body-2);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+
+  & p {
+    margin: 0;
+  }
+}
+
+.summary {
+  /* Triangle explicite : le reset du DS retire le marqueur natif qui signale l'état ouvert ou fermé */
+  display: list-item;
+  padding-block: var(--spacing-base-3);
+  list-style: disclosure-closed inside;
+
+  [open] > & {
+    list-style-type: disclosure-open;
+  }
+  color: var(--semantic-foreground-interactive);
+  font: var(--text-surtitle);
+  cursor: pointer;
+
+  composes: focusable from "../../components/_shared/focus.module.css";
+}
+
+.hazards {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+
+  & li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: var(--spacing-base-1) var(--spacing-base-3);
+    padding-block: var(--spacing-base-2);
+    border-block-end: 1px solid var(--semantic-border-subtle);
+    font: var(--text-body-2);
+  }
+}
+
+.score {
+  align-self: stretch;
+  padding: var(--spacing-base-4);
+  border: 1px solid var(--semantic-border-default);
+  border-radius: var(--radius-lg);
+}
+
+.fieldset {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base-5);
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.holeNav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-base-3);
+}
+
+.measures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-base-3);
+  margin: 0;
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+
+  & div {
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-base-2) var(--spacing-base-3);
+    border: 1px solid var(--semantic-border-subtle);
+    border-radius: var(--radius-lg);
+  }
+
+  & dt {
+    font: var(--text-caption-1);
+    color: var(--semantic-foreground-subtle);
+  }
+
+  & dd {
+    margin: 0;
+    font: var(--text-heading-5);
+  }
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-base-2) var(--spacing-base-4);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font: var(--text-caption-1);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+
+  & li {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-base-1);
+  }
+}
+
+/* Échantillons de légende, mêmes couleurs que le tracé du plan (indépendantes du thème, posées sur photo) */
+.swatch {
+  display: inline-block;
+  inline-size: var(--spacing-base-4);
+  block-size: var(--spacing-base-4);
+  border: 2px solid var(--core-rythm-grey-90);
+  border-radius: var(--radius-sm);
+}
+
+.swatchBunker {
+  background-color: var(--core-crayola-yellow-30);
+  border-color: var(--core-orange-50);
+}
+
+.swatchWater {
+  background-color: var(--core-blue-50);
+  border-color: var(--core-blue-30);
+  border-style: dashed;
+}
+
+.swatchAim {
+  border-radius: var(--radius-full);
+  background-color: var(--core-raspberry-red-60);
+}
+
+.swatchTarget {
+  border-radius: var(--radius-full);
+  background-color: var(--core-rythm-grey-00);
+}
+
+.swatchPlayer {
+  border-radius: var(--radius-full);
+  background-color: var(--core-blue-60);
+}
+
+.tips {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-base-3);
+}
+
+.walked {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base-0);
+  margin: 0;
+  padding: var(--spacing-base-3);
+  border: 1px solid var(--semantic-border-interactive);
+  border-radius: var(--radius-lg);
+  background-color: var(--semantic-background-subtle);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+
+  & span {
+    font: var(--text-caption-1);
+  }
+
+  & strong {
+    font: var(--text-heading-2);
+  }
+}

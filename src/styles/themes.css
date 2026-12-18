@@ -1,0 +1,100 @@
+/* Fichier généré par scripts/build-themes.mjs : ne pas modifier. */
+
+:root[data-theme="light"],
+:root[data-theme="sun"] {
+  color-scheme: light;
+  --semantic-background-accent: var(--core-watery-green-90);
+  --semantic-background-accent-active: var(--core-watery-green-80);
+  --semantic-background-accent-disabled: var(--core-rythm-grey-60);
+  --semantic-background-accent-hover: var(--core-watery-green-80);
+  --semantic-background-default: var(--core-rythm-grey-00);
+  --semantic-background-default-alt: var(--core-rythm-grey-10);
+  --semantic-background-error: var(--core-red-10);
+  --semantic-background-fade: var(--core-clear-transparent-light);
+  --semantic-background-fade-hover: var(--core-clear-transparent-light-subtle);
+  --semantic-background-info: var(--core-blue-10);
+  --semantic-background-subtle: var(--core-watery-green-10);
+  --semantic-background-success: var(--core-green-10);
+  --semantic-background-warning: var(--core-orange-10);
+  --semantic-border-accent: var(--core-watery-green-40);
+  --semantic-border-default: var(--core-rythm-grey-80);
+  --semantic-border-error: var(--core-red-90);
+  --semantic-border-info: var(--core-blue-70);
+  --semantic-border-interactive: var(--core-watery-green-90);
+  --semantic-border-interactive-active: var(--core-watery-green-80);
+  --semantic-border-interactive-disabled: var(--core-rythm-grey-40);
+  --semantic-border-interactive-hover: var(--core-watery-green-80);
+  --semantic-border-subtle: var(--core-rythm-grey-30);
+  --semantic-border-success: var(--core-green-70);
+  --semantic-border-warning: var(--core-orange-70);
+  --semantic-brand-complementary: var(--core-watery-green-80);
+  --semantic-brand-primary: var(--core-watery-green-90);
+  --semantic-brand-secondary: var(--core-watery-green-60);
+  --semantic-foreground-alternative: var(--core-watery-green-60);
+  --semantic-foreground-default: var(--core-rythm-grey-80);
+  --semantic-foreground-default-invert: var(--core-rythm-grey-00);
+  --semantic-foreground-disabled: var(--core-rythm-grey-40);
+  --semantic-foreground-error: var(--core-red-90);
+  --semantic-foreground-info: var(--core-blue-90);
+  --semantic-foreground-interactive: var(--core-watery-green-90);
+  --semantic-foreground-interactive-active: var(--core-watery-green-80);
+  --semantic-foreground-interactive-disabled: var(--core-rythm-grey-40);
+  --semantic-foreground-interactive-hover: var(--core-watery-green-80);
+  --semantic-foreground-subtle: var(--core-rythm-grey-60);
+  --semantic-foreground-success: var(--core-green-90);
+  --semantic-foreground-warning: var(--core-orange-90);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --semantic-background-accent: var(--core-watery-green-10);
+  --semantic-background-accent-active: var(--core-rythm-grey-00);
+  --semantic-background-accent-disabled: var(--core-rythm-grey-00);
+  --semantic-background-accent-hover: var(--core-watery-green-20);
+  --semantic-background-default: var(--core-rythm-grey-90);
+  --semantic-background-default-alt: var(--core-rythm-grey-80);
+  --semantic-background-error: var(--core-red-90);
+  --semantic-background-fade: var(--core-clear-transparent-dark);
+  --semantic-background-fade-hover: var(--core-clear-transparent-dark-subtle);
+  --semantic-background-info: var(--core-blue-90);
+  --semantic-background-subtle: var(--core-watery-green-90);
+  --semantic-background-success: var(--core-green-90);
+  --semantic-background-warning: var(--core-orange-90);
+  --semantic-border-accent: var(--core-watery-green-40);
+  --semantic-border-default: var(--core-rythm-grey-10);
+  --semantic-border-error: var(--core-red-30);
+  --semantic-border-info: var(--core-blue-30);
+  --semantic-border-interactive: var(--core-watery-green-10);
+  --semantic-border-interactive-active: var(--core-watery-green-20);
+  --semantic-border-interactive-disabled: var(--core-rythm-grey-60);
+  --semantic-border-interactive-hover: var(--core-watery-green-20);
+  --semantic-border-subtle: var(--core-rythm-grey-60);
+  --semantic-border-success: var(--core-green-30);
+  --semantic-border-warning: var(--core-orange-30);
+  --semantic-brand-complementary: var(--core-watery-green-60);
+  --semantic-brand-primary: var(--core-rythm-grey-00);
+  --semantic-brand-secondary: var(--core-watery-green-60);
+  --semantic-foreground-alternative: var(--core-watery-green-60);
+  --semantic-foreground-default: var(--core-rythm-grey-10);
+  --semantic-foreground-default-invert: var(--core-rythm-grey-80);
+  --semantic-foreground-disabled: var(--core-rythm-grey-60);
+  --semantic-foreground-error: var(--core-red-30);
+  --semantic-foreground-info: var(--core-blue-20);
+  --semantic-foreground-interactive: var(--core-watery-green-10);
+  --semantic-foreground-interactive-active: var(--core-watery-green-20);
+  --semantic-foreground-interactive-disabled: var(--core-rythm-grey-60);
+  --semantic-foreground-interactive-hover: var(--core-watery-green-20);
+  --semantic-foreground-subtle: var(--core-rythm-grey-30);
+  --semantic-foreground-success: var(--core-green-20);
+  --semantic-foreground-warning: var(--core-orange-20);
+}
+
+/* Plein soleil : contrastes renforcés, uniquement via les tokens core du DS */
+:root[data-theme="sun"] {
+  --semantic-foreground-default: var(--core-rythm-grey-90);
+  --semantic-foreground-subtle: var(--core-rythm-grey-80);
+  --semantic-border-default: var(--core-rythm-grey-80);
+  --semantic-border-subtle: var(--core-rythm-grey-70);
+  /* Tailles agrandies (F15) : les tokens de texte du DS sont en rem et suivent la police racine */
+  font-size: 112.5%;
+}

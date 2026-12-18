@@ -1,0 +1,32 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base-3);
+  align-self: stretch;
+  min-inline-size: 0;
+}
+
+.bullets,
+.steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base-2);
+  margin: 0;
+  padding-inline-start: var(--spacing-base-5);
+  font: var(--text-body-2);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+  overflow-wrap: anywhere;
+
+  & code {
+    font: var(--text-code);
+  }
+}
+
+.bullets {
+  list-style: disc;
+}
+
+.steps {
+  list-style: decimal;
+}

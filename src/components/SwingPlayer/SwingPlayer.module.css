@@ -1,0 +1,26 @@
+.root {
+  position: relative;
+  /* Vidéo en portrait : sa hauteur reste sous 70 % de l'écran */
+  inline-size: min(100%, 70dvh * var(--aspect, 0.5625));
+  aspect-ratio: var(--aspect, 9 / 16);
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  background-color: var(--core-rythm-grey-90);
+}
+
+.video {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: contain;
+}
+
+/* Laisse passer le pointeur : les contrôles natifs de la vidéo restent utilisables */
+.overlay {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  pointer-events: none;
+}

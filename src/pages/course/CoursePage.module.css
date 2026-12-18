@@ -1,0 +1,39 @@
+.full {
+  align-self: stretch;
+  min-inline-size: 0;
+}
+
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-base-2);
+  margin: 0;
+  font: var(--text-body-2);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+}
+
+/* Contournement du min-width de FormField (DS 4.3.0), voir SettingsPage.module.css */
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base-4);
+
+  & input {
+    min-inline-size: 0;
+  }
+}
+
+.link {
+  color: var(--semantic-foreground-interactive);
+  text-decoration: underline;
+  text-underline-offset: var(--spacing-base-0);
+
+  composes: focusable from "../../components/_shared/focus.module.css";
+
+  &:hover {
+    color: var(--semantic-foreground-interactive-hover);
+    text-decoration-thickness: var(--spacing-base-0);
+  }
+}

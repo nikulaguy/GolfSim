@@ -1,0 +1,71 @@
+.sides {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-base-3);
+  align-self: stretch;
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base-2);
+  margin: 0;
+  min-inline-size: 0;
+}
+
+.caption {
+  font: var(--text-caption-1);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-subtle);
+}
+
+.slider {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base-2);
+  font: var(--text-heading-6);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+}
+
+.range {
+  inline-size: 100%;
+  min-block-size: var(--spacing-base-8);
+  accent-color: var(--semantic-background-accent);
+
+  composes: focusable from "../../components/_shared/focus.module.css";
+}
+
+.position {
+  margin: 0;
+  font: var(--text-body-2);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+}
+
+.scroll {
+  overflow-x: auto;
+}
+
+.table {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font: var(--text-body-2);
+  font-family: var(--font-stack-sans-serif);
+  font-variant-numeric: tabular-nums;
+  color: var(--semantic-foreground-default);
+
+  & caption {
+    margin-block-end: var(--spacing-base-2);
+    font: var(--text-heading-6);
+    text-align: start;
+  }
+
+  & th,
+  & td {
+    padding: var(--spacing-base-2);
+    border-block-end: 1px solid var(--semantic-border-subtle);
+    text-align: start;
+    vertical-align: top;
+  }
+}

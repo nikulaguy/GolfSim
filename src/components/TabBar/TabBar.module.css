@@ -1,0 +1,66 @@
+.root {
+  position: fixed;
+  inset-inline: 0;
+  inset-block-end: 0;
+  z-index: 1;
+  border-block-start: 1px solid var(--semantic-border-default);
+  background-color: var(--semantic-background-default);
+  padding-block-end: env(safe-area-inset-bottom);
+}
+
+.list {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  flex: 1 1 0;
+}
+
+.link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-base-1);
+  min-block-size: var(--spacing-base-14);
+  /* Repère de page courante non porté par la seule couleur (RGAA 3.1) */
+  border-block-start: var(--spacing-base-0) solid transparent;
+  padding: var(--spacing-base-2) var(--spacing-base-1);
+  color: var(--semantic-foreground-subtle);
+  font: var(--text-caption-1);
+  text-decoration: none;
+
+  composes: transition from "../_shared/motion.module.css";
+
+  composes: focusable from "../_shared/focus.module.css";
+
+  &:hover {
+    color: var(--semantic-foreground-interactive-hover);
+  }
+
+  &[aria-current="page"] {
+    border-block-start-color: currentColor;
+    color: var(--semantic-foreground-interactive);
+    font-weight: var(--text-surtitle-font-weight);
+  }
+
+  &:focus-visible {
+    outline-offset: calc(-1 * var(--spacing-base-1));
+  }
+}
+
+.icon {
+  display: flex;
+
+  svg {
+    width: var(--spacing-base-6);
+    height: var(--spacing-base-6);
+  }
+}
+
+.label {
+  text-align: center;
+}

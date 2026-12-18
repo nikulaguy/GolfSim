@@ -1,0 +1,9 @@
+/* Copie conforme de @frontguys/ds src/components/_shared/focus.module.css (non exporté par le paquet) */
+.focusable:focus-visible {
+  outline: 2px solid var(--semantic-border-interactive-active);
+  outline-offset: 2px;
+
+  @media (forced-colors: active) {
+    outline-color: Highlight;
+  }
+}

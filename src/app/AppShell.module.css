@@ -1,0 +1,9 @@
+.main {
+  box-sizing: border-box;
+  inline-size: 100%;
+  max-inline-size: 40rem;
+  margin-inline: auto;
+  padding: var(--spacing-base-6) var(--spacing-base-4);
+  /* Espace réservé à la navigation basse fixe */
+  padding-block-end: calc(var(--spacing-base-24) + env(safe-area-inset-bottom));
+}

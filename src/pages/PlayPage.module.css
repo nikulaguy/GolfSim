@@ -1,0 +1,30 @@
+.full {
+  align-self: stretch;
+  min-inline-size: 0;
+
+  /* Contournement du min-width de FormField (DS 4.3.0), voir SettingsPage.module.css */
+  & input {
+    min-inline-size: 0;
+  }
+}
+
+.active {
+  align-self: stretch;
+  padding: var(--spacing-base-4);
+  border: 1px solid var(--semantic-border-interactive);
+  border-radius: var(--radius-lg);
+  background-color: var(--semantic-background-subtle);
+}
+
+.count {
+  margin: 0;
+  font: var(--text-caption-1);
+  color: var(--semantic-foreground-subtle);
+  font-family: var(--font-stack-sans-serif);
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}

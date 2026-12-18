@@ -1,0 +1,6 @@
+/* Copie conforme de @frontguys/ds src/components/_shared/motion.module.css (non exporté par le paquet) */
+.transition {
+  @media (prefers-reduced-motion: no-preference) {
+    transition: all 0.15s ease;
+  }
+}

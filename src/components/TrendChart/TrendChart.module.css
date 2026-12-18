@@ -1,0 +1,64 @@
+.root {
+  align-self: stretch;
+  margin: 0;
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+}
+
+.caption {
+  margin-block-end: var(--spacing-base-2);
+  font: var(--text-heading-6);
+}
+
+.svg {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  overflow: visible;
+}
+
+/* Grille et axes en retrait : l'œil va à la courbe */
+.grid {
+  stroke: var(--semantic-border-subtle);
+  stroke-width: 1;
+}
+
+.axis {
+  fill: var(--semantic-foreground-subtle);
+  font: var(--text-caption-2);
+}
+
+.line {
+  fill: none;
+  stroke: var(--semantic-foreground-interactive);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.marker {
+  fill: var(--semantic-foreground-interactive);
+  stroke: var(--semantic-background-default);
+  stroke-width: 2;
+}
+
+.hit {
+  fill: transparent;
+}
+
+.tooltip text {
+  fill: var(--semantic-foreground-default);
+  stroke: var(--semantic-background-default);
+  stroke-width: 4;
+  paint-order: stroke;
+  font: var(--text-caption-1);
+}
+
+@media (forced-colors: active) {
+  .line {
+    stroke: CanvasText;
+  }
+
+  .marker {
+    fill: CanvasText;
+  }
+}

@@ -1,0 +1,169 @@
+/*
+ * Tracé lisible sur photo aérienne et en plein soleil : contours épais à taille d'écran constante,
+ * remplissages translucides, motif de trait pour l'eau et le hors limites (pas de couleur seule).
+ */
+.root {
+  align-self: stretch;
+  margin: 0;
+}
+
+.svg {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  max-block-size: 70svh;
+  border: 1px solid var(--semantic-border-subtle);
+  border-radius: var(--radius-lg);
+  background-color: var(--semantic-background-default-alt);
+  touch-action: pan-y;
+  user-select: none;
+
+  & * {
+    vector-effect: non-scaling-stroke;
+  }
+}
+
+.attribution {
+  margin-block-start: var(--spacing-base-1);
+  font: var(--text-caption-2);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-subtle);
+  text-align: end;
+}
+
+.fairway {
+  fill: color-mix(in oklch, var(--core-green-40) 25%, transparent);
+  stroke: var(--core-green-40);
+  stroke-width: 1;
+}
+
+.green {
+  fill: color-mix(in oklch, var(--core-green-50) 35%, transparent);
+  stroke: var(--core-rythm-grey-00);
+  stroke-width: 2;
+}
+
+.bunker {
+  fill: color-mix(in oklch, var(--core-crayola-yellow-30) 55%, transparent);
+  stroke: var(--core-orange-50);
+  stroke-width: 2;
+}
+
+.water {
+  fill: color-mix(in oklch, var(--core-blue-50) 45%, transparent);
+  stroke: var(--core-blue-30);
+  stroke-width: 2;
+  stroke-dasharray: 6 3;
+}
+
+.out {
+  fill: none;
+  stroke: var(--core-rythm-grey-00);
+  stroke-width: 2;
+  stroke-dasharray: 2 4;
+}
+
+.tee {
+  fill: var(--core-rythm-grey-00);
+  stroke: var(--core-rythm-grey-90);
+  stroke-width: 1;
+}
+
+.measure {
+  fill: none;
+  stroke: var(--core-rythm-grey-00);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Texte blanc cerné de noir : lisible sur photo claire comme sombre */
+.label {
+  fill: var(--core-rythm-grey-00);
+  stroke: var(--core-rythm-grey-90);
+  paint-order: stroke;
+  font-family: var(--font-stack-sans-serif);
+  font-weight: var(--text-heading-5-font-weight);
+  pointer-events: none;
+}
+
+.start {
+  fill: var(--core-rythm-grey-00);
+  stroke: var(--core-rythm-grey-90);
+  stroke-width: 2;
+}
+
+.player {
+  fill: var(--core-blue-60);
+  stroke: var(--core-rythm-grey-00);
+  stroke-width: 3;
+}
+
+.handle {
+  cursor: grab;
+  touch-action: none;
+  outline: none;
+
+  &:active {
+    cursor: grabbing;
+  }
+
+  &:focus-visible .hit {
+    stroke: var(--core-rythm-grey-00);
+    stroke-width: 3;
+  }
+}
+
+.hit {
+  fill: transparent;
+  stroke: none;
+}
+
+.aim {
+  fill: var(--core-raspberry-red-60);
+  stroke: var(--core-rythm-grey-00);
+  stroke-width: 3;
+}
+
+.target {
+  fill: var(--core-rythm-grey-00);
+  stroke: var(--core-rythm-grey-90);
+  stroke-width: 3;
+}
+
+.targetCenter {
+  fill: var(--core-rythm-grey-90);
+}
+
+@media (forced-colors: active) {
+  .green,
+  .bunker,
+  .water,
+  .out,
+  .measure {
+    stroke: CanvasText;
+  }
+
+  .aim,
+  .target,
+  .player {
+    fill: Highlight;
+  }
+
+  .handle:focus-visible .hit {
+    stroke: Highlight;
+  }
+}
+
+/* Zoomé : un doigt déplace la vue au lieu de faire défiler la page */
+.zoomed {
+  touch-action: none;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-base-2);
+  margin-block-start: var(--spacing-base-2);
+}

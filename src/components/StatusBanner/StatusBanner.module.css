@@ -1,0 +1,33 @@
+.root {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-base-2) var(--spacing-base-4);
+  padding: var(--spacing-base-3) var(--spacing-base-4);
+  border-block-end: 1px solid var(--status-border);
+  background-color: var(--status-background);
+  color: var(--semantic-foreground-default);
+  font-family: var(--font-stack-sans-serif);
+}
+
+.info {
+  --status-background: var(--semantic-background-info);
+  --status-border: var(--semantic-border-info);
+}
+
+.warning {
+  --status-background: var(--semantic-background-warning);
+  --status-border: var(--semantic-border-warning);
+}
+
+.message {
+  margin: 0;
+  font: var(--text-caption-1);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-base-2);
+}

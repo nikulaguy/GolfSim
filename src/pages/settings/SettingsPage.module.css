@@ -1,0 +1,51 @@
+/* Les sections occupent toute la largeur de la page (Stack aligne ses enfants au début) */
+.section {
+  align-self: stretch;
+}
+
+/*
+ * Contournement d'un défaut du DS 4.3.0 : FormField fixe min-width: 20.5rem sur l'input,
+ * ce qui crée un défilement horizontal à 320 px (RGAA 10.11). À retirer quand le DS sera corrigé.
+ */
+.field input {
+  min-inline-size: 0;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-base-3);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+}
+
+/* Chrome n'applique pas le flex au contenu d'un details : espacement explicite */
+.details > * + * {
+  margin-block-start: var(--spacing-base-3);
+}
+
+/* Triangle explicite : le reset du DS retire le marqueur natif qui signale l'état ouvert ou fermé */
+.summary {
+  display: list-item;
+  padding-block: var(--spacing-base-3);
+  list-style: disclosure-closed inside;
+  color: var(--semantic-foreground-interactive);
+  font: var(--text-surtitle);
+  cursor: pointer;
+
+  composes: focusable from "../../components/_shared/focus.module.css";
+
+  [open] > & {
+    list-style-type: disclosure-open;
+  }
+}
+
+.clubs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 9rem), 1fr));
+  gap: var(--spacing-base-4);
+
+  & input {
+    min-inline-size: 0;
+  }
+}
