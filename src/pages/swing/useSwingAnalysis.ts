@@ -1,7 +1,11 @@
 import { useEffect, useState } from "react";
 
 import { useSettings } from "../../features/settings/SettingsProvider";
-import { analyzeSwing, framingIssues } from "../../features/swing/analysis";
+import {
+  analyzeSwing,
+  detectView,
+  framingIssues,
+} from "../../features/swing/analysis";
 import { loadPose, trimAround, updateSwing } from "../../features/swing/swings";
 import type { Swing } from "../../features/swing/swings";
 
@@ -37,17 +41,27 @@ export const useSwingAnalysis = (swing: Swing | undefined): AnalysisRun => {
           setProgress,
           controller.signal
         );
+        // L'angle détecté prime sur le choix fait à l'import : une vue erronée fausserait toutes les mesures
+        const detected = detectView(result.frames, result.aspect) ?? view;
         const analysis = analyzeSwing(
           result.frames,
-          view,
+          detected,
           settings.hand,
           result.aspect
         );
         await updateSwing(id, {
           status: analysis ? "done" : "failed",
+          view: detected,
           aspect: result.aspect,
           frames: result.frames,
-          framing: framingIssues(result.frames, result.brightness),
+          framing: [
+            ...framingIssues(result.frames, result.brightness),
+            ...(detected === view
+              ? []
+              : [
+                  `Vidéo détectée ${detected === "face" ? "de face" : "de profil"} : l’analyse utilise cet angle.`,
+                ]),
+          ],
           analysis,
           trim: trimAround(analysis, result.duration),
         });

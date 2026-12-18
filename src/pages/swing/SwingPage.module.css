@@ -88,3 +88,14 @@
   font: var(--text-caption-1);
   color: var(--semantic-foreground-subtle);
 }
+
+.status {
+  margin: 0;
+  font: var(--text-body-2);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-default);
+
+  &:empty {
+    display: none;
+  }
+}

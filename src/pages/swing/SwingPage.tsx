@@ -35,6 +35,7 @@ const NewSwing = (): ReactElement => {
   const galleryRef = useRef<HTMLInputElement>(null);
   const [view, setView] = useState<SwingView>("face");
   const [club, setClub] = useState("");
+  const [importing, setImporting] = useState(false);
 
   const onFile = async (
     event: ChangeEvent<HTMLInputElement>
@@ -44,6 +45,7 @@ const NewSwing = (): ReactElement => {
     if (!file) {
       return;
     }
+    setImporting(true);
     const id = await createSwing(file, view, (club || null) as ClubId | null);
     navigate(`/swing/${id}`);
   };
@@ -91,13 +93,20 @@ const NewSwing = (): ReactElement => {
         </ul>
       </details>
       <div className={styles.actions}>
-        <Button onClick={() => cameraRef.current?.click()}>
+        <Button disabled={importing} onClick={() => cameraRef.current?.click()}>
           Filmer un swing
         </Button>
-        <Button onClick={() => galleryRef.current?.click()} variant="secondary">
+        <Button
+          disabled={importing}
+          onClick={() => galleryRef.current?.click()}
+          variant="secondary"
+        >
           Importer une vidéo
         </Button>
       </div>
+      <p aria-live="polite" className={styles.status}>
+        {importing ? "Enregistrement de la vidéo sur ton téléphone…" : ""}
+      </p>
       <input
         accept="video/*"
         aria-label="Filmer un swing"

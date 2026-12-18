@@ -1,6 +1,12 @@
 import { describe, expect, it } from "vitest";
 
-import { analyzeSwing, framingIssues, LM, tipsFor } from "./analysis";
+import {
+  analyzeSwing,
+  detectView,
+  framingIssues,
+  LM,
+  tipsFor,
+} from "./analysis";
 import type { Landmark, Metric, PoseFrame, SwingAnalysis } from "./analysis";
 
 const FPS = 30;
@@ -155,5 +161,37 @@ describe("cadrage", () => {
   it("signale l'absence de corps détecté", () => {
     const frames = swing().map((f) => ({ ...f, image: null }));
     expect(framingIssues(frames, null)[0]).toMatch(/Corps non détecté/u);
+  });
+});
+
+describe("angle de vue", () => {
+  it("reconnaît une vue de face aux épaules larges", () => {
+    expect(detectView(swing(), 1)).toBe("face");
+  });
+
+  it("reconnaît une vue de profil aux épaules superposées", () => {
+    const frames = swing().map((f) => ({
+      ...f,
+      image:
+        f.image?.map((p, i) =>
+          i === LM.leftShoulder || i === LM.rightShoulder ? { ...p, x: 0.5 } : p
+        ) ?? null,
+    }));
+    expect(detectView(frames, 1)).toBe("profil");
+  });
+});
+
+describe("mains masquées", () => {
+  it("repère le swing quand le corps masque les mains à l'adresse", () => {
+    const frames = swing().map((f) => ({
+      ...f,
+      image:
+        f.image?.map((p, i) =>
+          f.t < 0.6 && (i === LM.leftWrist || i === LM.rightWrist)
+            ? { ...p, v: 0.02 }
+            : p
+        ) ?? null,
+    }));
+    expect(analyzeSwing(frames, "profil", "right", 1)).not.toBeNull();
   });
 });

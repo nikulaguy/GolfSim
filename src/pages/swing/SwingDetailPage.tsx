@@ -10,7 +10,7 @@ import { ArrowLeft, ArrowRight } from "@frontguys/ds/icons";
 import { useLiveQuery } from "dexie-react-hooks";
 import type { ReactElement } from "react";
 import { useEffect, useId, useRef, useState } from "react";
-import { useNavigate, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 
 import { Page } from "../../app/Page";
 import { useAnnounce } from "../../components/Announcer/Announcer";
@@ -211,9 +211,16 @@ const Viewer = ({ swing, analysis, url }: ViewerProps): ReactElement => {
   );
 };
 
+/** Étape affichée pendant l'analyse : le premier chargement du moteur peut prendre du temps */
+const progressLabel = (progress: number | null): string =>
+  progress
+    ? `Analyse des images sur ton téléphone : ${Math.round(progress * PERCENT)} %`
+    : "Chargement du moteur d’analyse (environ 24 Mo la première fois)…";
+
 const Analysis = ({ swing }: { swing: Swing }): ReactElement => {
   const url = useVideoUrl(swing.video);
   const run = useSwingAnalysis(swing);
+  const progressId = useId();
   if (swing.status === "pending") {
     return (
       <div className={styles.section}>
@@ -227,13 +234,18 @@ const Analysis = ({ swing }: { swing: Swing }): ReactElement => {
             </div>
           </>
         ) : (
-          <label className={styles.progress}>
-            Analyse de la vidéo sur ton téléphone
+          <div className={styles.progress}>
+            <p aria-live="polite" id={progressId}>
+              {progressLabel(run.progress)}
+            </p>
             <progress
+              aria-labelledby={progressId}
               max={PERCENT}
-              value={Math.round((run.progress ?? 0) * PERCENT)}
+              value={
+                run.progress ? Math.round(run.progress * PERCENT) : undefined
+              }
             />
-          </label>
+          </div>
         )}
       </div>
     );
@@ -243,7 +255,7 @@ const Analysis = ({ swing }: { swing: Swing }): ReactElement => {
       {swing.framing.length > 0 && (
         <div className={styles.warning}>
           <Heading as="h2" variant="h6">
-            Cadrage à revoir
+            Remarques sur la vidéo
           </Heading>
           <ul>
             {swing.framing.map((m) => (
@@ -260,11 +272,21 @@ const Analysis = ({ swing }: { swing: Swing }): ReactElement => {
           <BallEstimates analysis={swing.analysis} swing={swing} />
         </>
       ) : (
-        <Text>
-          Swing non repéré : l’app n’a pas trouvé d’adresse immobile suivie d’un
-          swing complet. Vérifie le cadrage et filme un nouveau swing, de
-          l’adresse au finish.
-        </Text>
+        <>
+          <Text>
+            Swing non repéré : l’app n’a pas trouvé d’adresse immobile suivie
+            d’un swing complet. Vérifie le cadrage et filme un nouveau swing, de
+            l’adresse au finish.
+          </Text>
+          <div className={styles.row}>
+            <Button
+              onClick={() => updateSwing(swing.id, { status: "pending" })}
+              variant="secondary"
+            >
+              Relancer l’analyse
+            </Button>
+          </div>
+        </>
       )}
     </>
   );
@@ -291,6 +313,9 @@ export const SwingDetailPage = (): ReactElement | null => {
   };
   return (
     <Page title={swingTitle(swing)}>
+      <Link className={styles.back} to="/swing">
+        Mes swings
+      </Link>
       <Text>{swingMeta(swing)}</Text>
       <Analysis swing={swing} />
       <Textarea

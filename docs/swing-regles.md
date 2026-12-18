@@ -16,6 +16,10 @@ Seule la référence de tempo (autour de 3 pour 1) vient des specs. Les autres s
 | Finish | Première immobilité après le pic. |
 | Impact | Point le plus bas des mains entre le haut et le finish. |
 
+Les mains sont suivies même peu visibles. Vu de profil, le corps les masque à l'adresse, mais MediaPipe estime leur position de façon stable. La confiance du tempo ne tient donc compte que du haut du backswing et de l'impact.
+
+Angle de vue : il est déduit de la première pose. Si la largeur des épaules dépasse 0,4 fois la longueur du buste, la vue est de face, sinon de profil. L'angle détecté remplace celui choisi à l'import, et l'app le signale.
+
 Immobilité : la vitesse des mains reste sous 8 % du pic pendant 3 images de suite. Comme ces seuils sont relatifs au pic, un ralenti ne fausse pas la détection.
 
 Sur des données de test, un tempo réel de 3 pour 1 est mesuré à 2,7 pour 1. La montée est détectée un peu après son vrai début, d'où une sous-estimation d'environ 10 %. Il faut vérifier cet écart sur de vraies vidéos.

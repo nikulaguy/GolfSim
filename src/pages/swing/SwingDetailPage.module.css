@@ -104,6 +104,10 @@
   font-family: var(--font-stack-sans-serif);
   color: var(--semantic-foreground-default);
 
+  & p {
+    margin: 0;
+  }
+
   & progress {
     inline-size: 100%;
     block-size: var(--spacing-base-3);
@@ -142,4 +146,19 @@
 
 .field input {
   min-inline-size: 0;
+}
+
+.back {
+  align-self: flex-start;
+  font: var(--text-body-2);
+  font-family: var(--font-stack-sans-serif);
+  color: var(--semantic-foreground-interactive);
+  text-decoration: underline;
+  text-underline-offset: var(--spacing-base-0);
+
+  composes: focusable from "../../components/_shared/focus.module.css";
+
+  &:hover {
+    color: var(--semantic-foreground-interactive-hover);
+  }
 }

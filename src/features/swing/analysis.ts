@@ -174,6 +174,35 @@ const hands = (lm: Landmark[]): Landmark =>
 
 const point = (lm: Landmark[], i: number): Landmark => lm[i] as Landmark;
 
+/** Largeur d'épaules / longueur du buste au-dessus de laquelle le golfeur est vu de face */
+const FACE_RATIO = 0.4;
+
+/**
+ * Angle de vue déduit de la première pose détectée : de face, les épaules sont larges ; de profil (dans l'axe de la cible),
+ * elles se superposent. Null si aucune pose.
+ */
+export const detectView = (
+  frames: PoseFrame[],
+  aspect: number
+): SwingView | null => {
+  const lm = frames.find((f) => f.image)?.image;
+  if (!lm) {
+    return null;
+  }
+  const shoulders = dist(
+    toVec(point(lm, LM.leftShoulder), aspect),
+    toVec(point(lm, LM.rightShoulder), aspect)
+  );
+  const torso = dist(
+    toVec(
+      midpoint(point(lm, LM.leftShoulder), point(lm, LM.rightShoulder)),
+      aspect
+    ),
+    toVec(midpoint(point(lm, LM.leftHip), point(lm, LM.rightHip)), aspect)
+  );
+  return torso > 0 && shoulders / torso > FACE_RATIO ? "face" : "profil";
+};
+
 /** Problèmes de cadrage détectés (F16), messages prêts à afficher */
 export const framingIssues = (
   frames: PoseFrame[],
@@ -237,14 +266,11 @@ interface Track {
 
 /** Images exploitables, mains lissées sur 3 images */
 const handTrack = (frames: PoseFrame[], aspect: number): Track[] => {
+  // Mains gardées même peu visibles : de profil, le corps les masque à l'adresse, mais MediaPipe estime
+  // leur position de façon stable. La visibilité ne sert qu'à la confiance des mesures.
   const usable = frames
     .map((f, index) => ({ f, index }))
-    .filter(
-      ({ f }) =>
-        f.image &&
-        point(f.image, LM.leftWrist).v >= MIN_VISIBILITY / 2 &&
-        point(f.image, LM.rightWrist).v >= MIN_VISIBILITY / 2
-    );
+    .filter(({ f }) => f.image);
   return usable.map(({ f, index }, i) => {
     const near = usable.slice(Math.max(0, i - 1), i + 2);
     const pts = near.map(({ f: g }) =>
@@ -687,11 +713,9 @@ export const analyzeSwing = (
     value: round1((phases.top - phases.address) / (phases.impact - phases.top)),
     unit: "ratio",
     hint: "Référence courante autour de 3 pour 1.",
+    // L'adresse est repérée par l'immobilité, fiable même mains masquées : seuls le haut et l'impact comptent
     confidence: confidenceOf(
-      visibilityOf(
-        [at.address, at.top, at.impact],
-        [LM.leftWrist, LM.rightWrist]
-      )
+      visibilityOf([at.top, at.impact], [LM.leftWrist, LM.rightWrist])
     ),
   };
   const metrics = [
