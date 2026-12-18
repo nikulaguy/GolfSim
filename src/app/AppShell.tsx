@@ -10,6 +10,7 @@ import { StatusBanner } from "../components/StatusBanner/StatusBanner";
 import { TabBar } from "../components/TabBar/TabBar";
 import type { TabBarItem } from "../components/TabBar/TabBar";
 import { useOnline } from "../features/network/useOnline";
+import { SwingAnalysisRunner } from "./SwingAnalysisRunner";
 import { UpdatePrompt } from "./UpdatePrompt";
 
 import styles from "./AppShell.module.css";
@@ -34,6 +35,7 @@ export const AppShell = (): ReactElement => {
         />
       )}
       <UpdatePrompt />
+      <SwingAnalysisRunner />
       <main className={styles.main} id="contenu">
         <Outlet />
       </main>

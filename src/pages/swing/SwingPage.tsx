@@ -13,8 +13,11 @@ import type { ClubId } from "../../features/settings/settings";
 import type { SwingView } from "../../features/swing/analysis";
 import { createSwing, formatSize } from "../../features/swing/swings";
 import { swingMeta, swingTitle } from "./labels";
+import { useSwingProgress } from "./useSwingAnalysis";
 
 import styles from "./SwingPage.module.css";
+
+const PERCENT = 100;
 
 const CLUB_OPTIONS = [
   { value: "", label: "Non précisé" },
@@ -22,10 +25,24 @@ const CLUB_OPTIONS = [
 ];
 
 const STATUS_LABEL = {
-  pending: "Analyse à faire",
+  pending: "",
   done: "",
   failed: "Swing non repéré",
 } as const;
+
+/** Avancement d'une analyse en cours, visible depuis la liste */
+const PendingProgress = ({ id }: { id: string }): ReactElement => {
+  const run = useSwingProgress(id);
+  let label = "Analyse en attente";
+  if (run?.error) {
+    label = "Analyse interrompue : ouvre le swing pour la relancer";
+  } else if (run?.progress) {
+    label = `Analyse en cours : ${Math.round(run.progress * PERCENT)} %`;
+  } else if (run) {
+    label = "Analyse en cours : chargement du moteur";
+  }
+  return <p className={styles.meta}>{label}</p>;
+};
 
 /** Nouveau swing (F16) : vue, club, capture ou import */
 const NewSwing = (): ReactElement => {
@@ -183,6 +200,7 @@ const Library = (): ReactElement | null => {
                       .filter(Boolean)
                       .join(" · ")}
                   </p>
+                  {s.status === "pending" && <PendingProgress id={s.id} />}
                   {s.notes && <p className={styles.meta}>{s.notes}</p>}
                 </div>
                 {s.status === "done" && (

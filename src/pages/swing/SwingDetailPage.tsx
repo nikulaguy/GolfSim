@@ -29,7 +29,7 @@ import type { Swing } from "../../features/swing/swings";
 import { NotFoundPage } from "../NotFoundPage";
 import { BallEstimates } from "./BallEstimates";
 import { swingMeta, swingTitle } from "./labels";
-import { useSwingAnalysis } from "./useSwingAnalysis";
+import { retryAnalysis, useSwingProgress } from "./useSwingAnalysis";
 
 import styles from "./SwingDetailPage.module.css";
 
@@ -219,30 +219,32 @@ const progressLabel = (progress: number | null): string =>
 
 const Analysis = ({ swing }: { swing: Swing }): ReactElement => {
   const url = useVideoUrl(swing.video);
-  const run = useSwingAnalysis(swing);
+  const run = useSwingProgress(swing.id);
   const progressId = useId();
   if (swing.status === "pending") {
     return (
       <div className={styles.section}>
-        {run.error ? (
+        {run?.error ? (
           <>
             <p className={styles.error} role="alert">
               {run.error}
             </p>
             <div className={styles.row}>
-              <Button onClick={() => run.retry()}>Réessayer l’analyse</Button>
+              <Button onClick={() => retryAnalysis(swing.id)}>
+                Réessayer l’analyse
+              </Button>
             </div>
           </>
         ) : (
           <div className={styles.progress}>
             <p aria-live="polite" id={progressId}>
-              {progressLabel(run.progress)}
+              {progressLabel(run?.progress ?? 0)}
             </p>
             <progress
               aria-labelledby={progressId}
               max={PERCENT}
               value={
-                run.progress ? Math.round(run.progress * PERCENT) : undefined
+                run?.progress ? Math.round(run.progress * PERCENT) : undefined
               }
             />
           </div>
