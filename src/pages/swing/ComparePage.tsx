@@ -51,7 +51,7 @@ const Side = ({
   position,
   skeleton,
 }: SideProps): ReactElement | null => {
-  const url = useVideoUrl(swing.video);
+  const url = useVideoUrl(swing);
   const video = useRef<HTMLVideoElement | null>(null);
   const analysis = swing.analysis as SwingAnalysis;
   useEffect(() => {

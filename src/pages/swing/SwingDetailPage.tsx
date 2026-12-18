@@ -47,19 +47,41 @@ export const formatMetric = (m: Metric): string => {
   return m.unit === "%" ? `${sign}${number(m.value)} %` : `${number(m.value)}°`;
 };
 
-/** URL locale de la vidéo, libérée en quittant la page */
-export const useVideoUrl = (blob: Blob | undefined): string | null => {
+/**
+ * URL locale de la vidéo, libérée en quittant la page.
+ * Liée au swing et non à l'objet Blob : chaque relecture de la base renvoie un nouveau Blob, et changer
+ * la source en cours de chargement casse la lecture sur iOS. La vidéo est recopiée en mémoire avec son
+ * type explicite : Safari lit mal une vidéo directement issue d'IndexedDB.
+ */
+export const useVideoUrl = (
+  swing: Pick<Swing, "id" | "video">
+): string | null => {
   const [url, setUrl] = useState<string | null>(null);
+  const { id, video } = swing;
+  // Une URL par swing, pas par relecture du Blob
+  /* oxlint-disable react/exhaustive-effect-dependencies, react-hooks/exhaustive-deps */
   useEffect(() => {
-    if (!blob) {
-      return;
-    }
-    const next = URL.createObjectURL(blob);
-    // URL liée au cycle de vie du composant : créée et libérée dans le même effet
-    // oxlint-disable-next-line react/set-state-in-effect
-    setUrl(next);
-    return () => URL.revokeObjectURL(next);
-  }, [blob]);
+    let created: string | null = null;
+    let cancelled = false;
+    const load = async (): Promise<void> => {
+      const copy = new Blob([await video.arrayBuffer()], {
+        type: video.type || "video/mp4",
+      });
+      if (!cancelled) {
+        created = URL.createObjectURL(copy);
+        // #t : iOS affiche alors la première image au lieu d'un cadre noir
+        setUrl(`${created}#t=0.001`);
+      }
+    };
+    load();
+    return () => {
+      cancelled = true;
+      if (created) {
+        URL.revokeObjectURL(created);
+      }
+    };
+  }, [id]);
+  /* oxlint-enable react/exhaustive-effect-dependencies, react-hooks/exhaustive-deps */
   return url;
 };
 
@@ -218,7 +240,7 @@ const progressLabel = (progress: number | null): string =>
     : "Chargement du moteur d’analyse (environ 24 Mo la première fois)…";
 
 const Analysis = ({ swing }: { swing: Swing }): ReactElement => {
-  const url = useVideoUrl(swing.video);
+  const url = useVideoUrl(swing);
   const run = useSwingProgress(swing.id);
   const progressId = useId();
   if (swing.status === "pending") {
